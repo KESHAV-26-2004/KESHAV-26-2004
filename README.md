@@ -1,230 +1,77 @@
-# 👋 Hi, I'm Keshav
-
 <p align="center">
-🎓 B.Tech Computer Science & Engineering — Bennett University <br>
-🚀 Full-Stack Developer | AI Engineer | Vision Systems Builder <br>
-🎮 Game Dev Enthusiast | Project-Driven Learner
+  <img src="https://raw.githubusercontent.com/KESHAV-26-2004/KESHAV-26-2004/main/assets/banner.jpg" alt="Keshav Verma — Full-Stack Architecture & AI Vision Systems" width="100%" />
 </p>
 
-<p align="center">
+<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=KESHAV-26-2004&color=blue)
-![GitHub stars](https://img.shields.io/github/stars/KESHAV-26-2004?style=social)
+# Keshav Verma
 
-</p>
+**B.Tech Computer Science & Engineering · Bennett University**  
+*Full-Stack Mobile & Web Systems · Applied AI & NLP · Computer Vision Pipelines · Reinforcement Learning*
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://keshav-developer.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keshav262004)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:keshukumar49@gmail.com)
+[![FlatLedger Live](https://img.shields.io/badge/FlatLedger_PWA-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flatledger-keshav.web.app/)
+[![VaaniMed Live](https://img.shields.io/badge/VaaniMed_Demo-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://vannimed.vercel.app/)
 
-# 🚀 About Me
-
-I enjoy building complete systems from scratch — combining software engineering, AI, and interactive experiences.
-
-Most of my projects focus on **real-world systems**, where backend architecture, AI models, and user experience come together.
-
-My projects span across:
-
-* **Full-Stack Applications**
-* **AI & Machine Learning Systems**
-* **Mobile Applications**
-* **Computer Vision**
-* **Game Development**
-
-I focus heavily on **project-based learning**, building real applications that solve practical problems.
+</div>
 
 ---
 
-# 🧠 Tech Stack
-
-### 💻 Languages
-
-`Python` `JavaScript` `Java` `Dart` `C++`
-
-### 🌐 Frontend
-
-`React` `Next.js` `Flutter` `React Native` `Tailwind CSS` `HTML` `CSS` `GSAP`
-
-### ⚙️ Backend
-
-`Firebase` `Flask` `Node.js` `Express` `MySQL` `SQLite`
-
-### 🤖 AI / Machine Learning
-
-`PyTorch` `Transformers` `NLP` `Computer Vision` `Reinforcement Learning`
-
-### 🛠 Tools
-
-`Git` `GitHub` `Jupyter` `Android Studio` `VS Code` `NetBeans`
+> *"I build complete, production-oriented software systems from scratch — combining scalable backend architecture, applied deep learning, computer vision pipelines, and responsive mobile/web interfaces."*
 
 ---
 
-# 📚 Currently Exploring
+### 🚀 Flagship Engineering Showcase
 
-- DevOps & deployment pipelines  
-- Computer Vision & imaging systems  
-- Scalable backend architecture
+#### 1. **FlatLedger** — Shared Villa Expense & Algorithmic Debt Settlement
+- **Architecture:** Flutter + Riverpod mobile/web client backed by a TypeScript/Express API on Google Cloud Run, Firebase Auth, and Cloud Firestore.
+- **Verified Benchmarks:**
+  - `100.0%` payload body saved via weak ETag `304` (`8,194 B → 0 B` on `/expenses`, `0` Firestore reads on `/home`).
+  - In-memory LRU cache (`/home`): Cold `p50 = 32.92 ms` (`101.1` avg DB reads) → Warm `p50 = 0.01 ms` (`0` DB reads).
+  - Concurrency safety: `20` simultaneous identical `POST`s with same idempotency key → `1` expense, `1` obligation, exact `100 INR` owed (`0` duplicates, `0` balance drift).
+  - CI & Testing: `44` Flutter tests (`flutter analyze` clean), `52` backend unit/security tests, multi-stage Docker build.
+- **Links:** [GitHub](https://github.com/KESHAV-26-2004/FlatLedger) · [Live PWA](https://flatledger-keshav.web.app/) · [Android APK](https://github.com/KESHAV-26-2004/FlatLedger/releases)
 
----
-
-# 📌 Featured Projects
-
-### 🤖 AI Insight Pipeline
-
-End-to-end AI system that performs dataset profiling, sentiment detection, feature engineering, relation discovery, and generates professional analytical reports.
-
-🔗 https://github.com/KESHAV-26-2004/ai_insight_pipeline
-
-Tech
-`Python` `PyTorch` `Pandas` `Transformers`
+#### 2. **VaaniMed** — Multilingual Voice-First Clinical Intake & Neuro-Symbolic Triage
+- **Architecture:** React + TypeScript frontend (Vercel) paired with a FastAPI Python backend (Google Cloud Run) integrating Groq LPU ASR/LLM, Mistral AI, and Microsoft Edge-TTS.
+- **Links:** [GitHub](https://github.com/KESHAV-26-2004/VaaniMed) · [Live Demo](https://vannimed.vercel.app/)
 
 ---
 
-### 📷 Advanced ISP Pipeline
+### 📌 Selected Systems & Research Projects
 
-Research-grade camera ISP pipeline that converts RAW Bayer data into high-quality RGB images using demosaicing, white balance, color correction, exposure tuning, and gamma rendering.
-
-🔗 https://github.com/KESHAV-26-2004/Advanced-ISP-Pipeline
-
-Tech  
-`Python` `OpenCV` `NumPy` `Image Processing` `Computer Vision`
-
----
-
-### 🏥 Clinic Management System (Full Stack)
-
-Full-stack healthcare platform for managing patients, visits, prescriptions, billing, and queue workflow.
-
-🔗 https://github.com/KESHAV-26-2004/clinic-management-system
-
-Tech
-`React` `Node.js` `Express` `SQLite`
+| Domain | Project | What It Does | Core Stack | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **Computer Vision** | **Advanced-ISP-Pipeline** | 6-stage software Image Signal Processor converting RAW Bayer sensor data to calibrated sRGB (linearization, Malvar-He-Cutler demosaicing, $3\times3$ CCM, gamma, denoising) | `Python` `OpenCV` `NumPy` `RawPy` | [Repo](https://github.com/KESHAV-26-2004/Advanced-ISP-Pipeline) |
+| **AI Privacy** | **Deep Adaptive Image Anonymizer** | Context-aware PII detection and adaptive redaction/inpainting using an EfficientNet backbone exported to ONNX Runtime | `PyTorch` `EfficientNet` `ONNX` `OpenCV` | [Repo](https://github.com/KESHAV-26-2004/deep-adaptive-image-anonymizer) |
+| **AI & NLP** | **AI Insight Pipeline** | Automated CSV profiling, sentiment detection, statistical correlation discovery, and GPT-2 narrative report generation | `PyTorch` `Transformers` `GPT-2` `Pandas` | [Repo](https://github.com/KESHAV-26-2004/ai_insight_pipeline) |
+| **Reinforcement Learning** | **GoUp-RL** | 4-stage curriculum-trained Double DQN agent mastering a custom 2D vertical platformer | `PyTorch` `Gymnasium` `Pygame` `NumPy` | [Repo](https://github.com/KESHAV-26-2004/GoUp-RL) |
+| **Game & WebAssembly** | **GO UP + GoUp-Deploy** | 2D vertical procedural platformer compiled to browser WebAssembly via Pygbag and Windows `.exe` via PyInstaller | `Python` `Pygame` `Pygbag` `PyInstaller` | [Play Online](https://keshav-26-2004.github.io/GoUp-Deploy/) · [Source](https://github.com/KESHAV-26-2004/GOUP) |
+| **Full-Stack Web** | **Clinic Management System** | Full-stack outpatient platform managing patient queues, visits, e-prescriptions, and billing workflows | `React` `Node.js` `Express` `SQLite` | [Repo](https://github.com/KESHAV-26-2004/clinic-management-system) |
+| **Mobile Logistics** | **Campus Laundry App** | Dual-portal (Student & Staff) campus laundry order placement and real-time lifecycle tracking | `Flutter` `Firebase Auth` `Cloud Firestore` | [Repo](https://github.com/KESHAV-26-2004/laundry-app) |
 
 ---
 
-### 🔒 Deep Adaptive Image Anonymizer (DAIA)
+### 🛠️ Technical Toolchain
 
-Computer vision system that detects sensitive regions in images and applies adaptive anonymization filters using EfficientNet.
-
-🔗 https://github.com/KESHAV-26-2004/deep-adaptive-image-anonymizer
-
-Tech
-`Python` `PyTorch` `OpenCV`
-
----
-
-### 💌 Shared Diary Web App
-
-Private collaborative diary platform where trusted users share thoughts and memories.
-
-🔗 https://github.com/KESHAV-26-2004/shared-diary-app
-
-Tech
-`React` `Firebase` `TypeScript`
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Dart` `TypeScript` `JavaScript` `Python` `Java` `SQL` `C++` |
+| **Mobile & Frontend** | `Flutter` `Riverpod` `React` `Next.js` `Tailwind CSS` |
+| **Backend & Cloud** | `Node.js` `Express` `FastAPI` `Firebase Auth` `Cloud Firestore` `PostgreSQL` `SQLite` `Cloud Run` |
+| **AI / ML & Vision** | `PyTorch` `Hugging Face Transformers` `Groq / Mistral` `OpenCV` `ONNX Runtime` `NumPy` `Pandas` |
+| **DevOps & Tooling** | `Docker` `GitHub Actions` `Vercel` `Git` `Linux` |
 
 ---
 
-### 🧺 Laundry Management App
-
-Flutter mobile application enabling students to place laundry orders and staff to manage processing with real-time updates.
-
-🔗 https://github.com/KESHAV-26-2004/laundry-app
-
-Tech
-`Flutter` `Firebase` `Firestore`
-
----
-
-### 🎮 GO UP – 2D Platformer Game
-
-Original vertical platformer built in Python using Pygame with procedural platforms and game physics.
-
-🔗 https://github.com/KESHAV-26-2004/GOUP
-
-Tech
-`Python` `Pygame`
-
----
-
-# 🌐 Portfolio
-
-🚀 **Live Portfolio**
-
-[https://my-portfolio-six-smoky-95.vercel.app/](https://my-portfolio-six-smoky-95.vercel.app/)
-
----
-
-# 🚀 Highlight Projects
+### 🐍 Contribution Activity
 
 <p align="center">
-
-<a href="https://github.com/KESHAV-26-2004/clinic-management-system">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=KESHAV-26-2004&repo=clinic-management-system&theme=tokyonight"/>
-</a>
-
-<a href="https://github.com/KESHAV-26-2004/ai_insight_pipeline">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=KESHAV-26-2004&repo=ai_insight_pipeline&theme=tokyonight"/>
-</a>
-
-<a href="https://github.com/KESHAV-26-2004/Advanced-ISP-Pipeline">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=KESHAV-26-2004&repo=Advanced-ISP-Pipeline&theme=tokyonight"/>
-</a>
-
-<a href="https://github.com/KESHAV-26-2004/deep-adaptive-image-anonymizer">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=KESHAV-26-2004&repo=deep-adaptive-image-anonymizer&theme=tokyonight"/>
-</a>
-
-</p>
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=KESHAV-26-2004&show_icons=true&theme=tokyonight" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KESHAV-26-2004&layout=compact&theme=tokyonight" height="170"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KESHAV-26-2004&theme=tokyo-night"/>
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=KESHAV-26-2004&theme=tokyonight" />
-</p>
-
----
-
-# 📫 Contact
-
-📧 Email
-[keshukumar49@gmail.com](mailto:keshukumar49@gmail.com)
-
-💼 LinkedIn
-[https://linkedin.com/in/keshav262004](https://linkedin.com/in/keshav262004)
-
-🌐 Portfolio
-[https://my-portfolio-six-smoky-95.vercel.app/](https://my-portfolio-six-smoky-95.vercel.app/)
-
----
-
-# ⚡ Fun Fact
-
-At night I design apps, experiment with AI models, and imagine new game mechanics before sleeping 🎮
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/KESHAV-26-2004/KESHAV-26-2004/output/github-contribution-grid-snake.svg" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KESHAV-26-2004/KESHAV-26-2004/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KESHAV-26-2004/KESHAV-26-2004/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KESHAV-26-2004/KESHAV-26-2004/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </p>
